@@ -1,140 +1,103 @@
-# StudyNotion
+🚀 Edu Alt Tech
 
-## Live Preview: [StudyNotion](https://study-notion-six-sable.vercel.app/)
+Redefining Education Through Innovation & Flexibility
 
-## Overview
+Edu Alt Tech is a next-generation alternative education platform designed to solve the limitations of traditional learning systems. We provide flexible, skill-focused, and mentorship-driven education powered by technology.
 
-StudyNotion is a full-stack edtech platform built using the MERN stack. It provides an interactive learning experience with secure authentication, role-based access, and seamless payment processing.
+🌍 Problem We Are Solving
 
-## Features
+Traditional education struggles with:
 
-- **Course Management**: Users can create, manage, and enroll in courses.
-- **Secure Authentication**: JWT-based authentication for secure user sign-ins and session management.
-- **Role-Based Access**: Streamlined user experience with different interfaces for students, instructors, and admins.
-- **Payment Integration**: Razorpay payment gateway for secure and seamless transactions.
-- **State Management**: Redux Toolkit for efficient state handling and improved performance.
+⏳ Poor time management flexibility
 
-## Tech Stack
+📉 Decrease in critical thinking skills
 
-### Frontend
-- React
-- Tailwind CSS
-- Redux Toolkit
+🤝 Lack of personalized mentoring
 
+🔄 Comparison-driven academic pressure
 
-### Backend
-- Node.js
-- Express.js
-- MongoDB
-- JWT Authentication
-- Razorpay Integration
+🎯 Skill mismatch leading to unemployment
 
-## Installation
+Students need adaptive learning, not rigid systems.
 
-### Prerequisites
+💡 Our Solution
 
-Make sure you have the following installed:
-- Node.js (v14 or higher)
-- npm or yarn
-- MongoDB
+Edu Alt Tech is a SaaS-based platform that provides:
 
-### Setup
+🕒 Flexible class scheduling
 
-1. Clone the repository:
-```bash
-git clone https://github.com/aryan-aswal/EdTech-Website
-cd StudyNotion
-```
+👨‍🏫 Live interactive sessions
 
-2. Install dependencies for both client and server:
-```bash
-# Install client dependencies
-cd client
-npm install
+🎓 Alternative learning paths
 
-# Install server dependencies
-cd ../server
-npm install
-```
+🧠 Skill-based curriculum
 
-3. Create a `.env` file in the server directory with the following variables:
-```
-MAIL_HOST = your_mail_host
-MAIL_PASS = your_mail_password
-MAIL_USER = your_mail_username
-PORT = 5000
-MONGODB_URL = your_mongodb_url (MongoDB URI)
-JWT_SECRET = your_jwt_secret 
-FOLDER_NAME = your_folder_name
-RAZORPAY_KEY = your_razorpay_key 
-RAZORPAY_SECRET = your_razorpay_secret
-WEBHOOK_SECRET = your_webhook_secret
-CLOUD_NAME = your_cloud_name
-API_KEY = your_api_key
-API_SECRET = your_api_secret
-```
+📊 Progress tracking & analytics
 
-4. Create a `.env` file in the client directory with the following variables:
-```
-VITE_API_URL = your_server_base_url
-VITE_API_RAZORPAY_KEY = your_razorpay_key
-```
+🤖 AI-driven personalization (Upcoming)
 
-4. Start the backend server:
-```bash
-cd server
-npm run dev
-```
+🛠 Tech Stack
 
-5. Start the frontend client:
-```bash
-cd client
-npm run dev
-```
+Frontend:
 
-The application should now be running on `http://localhost:5173` with the backend server on `http://localhost:5000`.
+HTML / CSS / JavaScript / React (if used)
 
-## Usage
+Backend:
 
-1. Sign up or log in as a student or instructor.
-2. Browse available courses and enroll in them.
-3. Instructors can create and manage course content.
-4. Payments for premium courses are processed via Razorpay.
+Node.js / Express (if used)
 
-## Folder Structure
+Database:
 
-```
-/StudyNotion
-├── client/          # Frontend React application
-│   ├── public/      # Static files
-│   ├── src/         # Source files
-│   └── package.json # Frontend dependencies
-├── server/          # Backend Node.js application
-│   ├── config/      # Configuration files
-│   ├── controllers/ # Request handlers
-│   ├── models/      # Database models
-│   ├── routes/      # API routes
-│   └── package.json # Backend dependencies
-├── .gitignore       # Git ignore file
-└── README.md        # Project documentation
-```
+MongoDB / Firebase (if used)
 
-## Contributing
+Deployment:
 
-Contributions are welcome! Please follow these steps:
+Vercel / Render / AWS (update based on your hosting)
 
-1. Fork the repository
-2. Create a new branch (`git checkout -b feature/improvement`)
-3. Make your changes
-4. Commit your changes (`git commit -am 'Add new feature'`)
-5. Push to the branch (`git push origin feature/improvement`)
-6. Submit a Pull Request
+📌 Key Features
 
-## Contact
+Student Dashboard
 
-If you have any questions or suggestions, please feel free to reach out:
+Mentor Dashboard
 
-- GitHub Issues: [Create an issue](https://github.com/aryan-aswal/EdTech-Website)
-- Email: [aryanaswal45@gmail.com](mailto:aryanaswal45@gmail.com)
-- LinkedIn: [Aryan Aswal](https://www.linkedin.com/in/aryanaswal/)
+Live Session Booking
 
+Skill-Based Learning Modules
+
+Progress Analytics
+
+Certification System (Upcoming)
+
+🏗 Project Structure
+/public
+/src
+  /components
+  /pages
+  /utils
+README.md
+package.json
+🚀 Vision
+
+To build an education ecosystem where students learn based on interest, skills, and future industry demand rather than outdated curriculum structures.
+
+👥 Team
+
+Founded by passionate innovators focused on transforming education for the next generation.
+
+Founder: Uma Krishna Kanth Chokkapu
+
+📈 Future Roadmap
+
+AI Mentor Assistant
+
+Peer Learning Network
+
+Industry Internship Integration
+
+Blockchain-Based Certificates
+
+Skill-Matching Job Engine
+
+🤝 Contributing
+
+We welcome developers, educators, and innovators to collaborate and improve the future of learning.
