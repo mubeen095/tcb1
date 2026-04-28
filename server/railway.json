@@ -1,0 +1,12 @@
+# Railway Configuration File
+# This tells Railway how to run your application
+
+# Environment variables (add in Railway dashboard)
+ENV_FILE=.env
+
+# Build configuration
+[build]
+builder = "heroku.buildpacks"
+
+[start]
+cmd = "node server.js"
